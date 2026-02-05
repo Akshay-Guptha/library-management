@@ -26,3 +26,11 @@ class Library:
             print(f"Book '{book_name}' removed.")
         else:
             print("Book not found.")
+def login(username, password):
+    users = {"admin": "admin123", "student": "student123"}
+    if username in users and users[username] == password:
+        print("Login successful!")
+        return True
+    else:
+        print("Invalid credentials")
+        return False
