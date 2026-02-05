@@ -20,3 +20,9 @@ class Library:
         print("Registered Students:")
         for sid, name in self.students.items():
             print(sid, ":", name)
+    def remove_book(self, book_name):
+        if book_name in self.books:
+            self.books.remove(book_name)
+            print(f"Book '{book_name}' removed.")
+        else:
+            print("Book not found.")
